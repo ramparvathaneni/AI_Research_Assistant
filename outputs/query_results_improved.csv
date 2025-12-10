@@ -1,0 +1,109 @@
+score,passage,doc_id,title,source,chunk_id,authors,year,citation_count,paper_type,abstract,summary,summary_type,summary_method,context_used
+0.6497499346733093,"Although the equations
+appear to be more complicated, the dimensions of the matrices involved are smaller
+than those of the matrices in the Kalman ﬁlter. We will now do a rough operations count of those implementation equations just
+to be sure that they do, indeed, decrease computational requirements. Table 8.2 is a breakdown of the operations counts for implementing the equations
+in Table 8.1. The formulas (in angle brackets) above the matrix formulas give the
+rough operations counts for implementing those formulas. An “operation” in this
+accounting is roughly equivalent to a multiply-and-accumulate. The operationscounts are expressed in terms of the number of measurements ( ‘, the dimension of
+the measurement vector), the number of essential state variables ( n
+1), and the
+number of nuisance state variables ( nv).",0,KALMAN FILTERING KALMAN FILTERING,C:\Users\tsrpa\PycharmProject\AI_Research_Assistant\Kalman Filtering and Matlab.pdf,356,"['any means', 'electronic', 'mechanical', 'photocopying', 'recording']",2008,1826,,,"Although the equations appear to be more complicated, the dimensions of the matrices involved are smaller than those in the Kalman filter. We will now do a rough operations count of those implementation equations just to be sure that they do, indeed, decrease computational requirements. Table 8.2 is a breakdown of the operations counts for implementing the equations.",transformers_fallback,RAG with BART,"{'title': 'KALMAN FILTERING KALMAN FILTERING', 'authors': ['any means', 'electronic', 'mechanical', 'photocopying', 'recording'], 'abstract_included': False, 'passage_length': 130}"
+0.6262239813804626,"[238] G. T. Schmidt, ed., Practical Aspects of Kalman Filtering Implementation , AGARD–
+LS–82, NATO Advisory Group for Aerospace Research and Development, London,
+May 1976. [239] S. F. Schmidt, “Applications of state-space methods to navigation problems,” in
+Advances in Control Systems , (C. T. Leondes, ed. ), Vol. 3, pp. 293–340, Academic
+Press, New York, 1966. [240] S. F. Schmidt, “Computational techniques in Kalman ﬁltering,” in Theory and
+Applications of Kalman Filtering , AGARDograph 139, NATO Advisory Group for
+Aerospace Research and Development, London, Feb. 1970. [241] S. F. Schmidt, “The Kalman ﬁlter: Its recognition and development for aerospace appli-
+cations,” AIAA Journal of Guidance and Control , Vol. 4, No. 1, pp. 4–8, 1981. [242] Schuler, M., “Die Storung von Pendul-und Krieselapparaten durch die Beschleunigung
+der Fahrzeuges,” Physicalische Zeitschrift , Vol. B, p. 24, 1923. [243] D. G. Schultz and J. L. Melsa, State Functions and Linear Control Systems , McGraw-
+Hill, New York, 1967. [244] M. Schwartz and L. Shaw, Signal Processing, Discrete Spectral Analysis, Detection,
+and Estimation , McGraw-Hill, New York, 1975. [245] F. C. Schweppe, “Evaluation of likelihood functions for Gaussian signals,” IEEE
+Transactions on Information Theory , Vol. IT-11, pp. 61–70, 1965. [246] F. C. Schweppe, Uncertain Dynamic Systems , Prentice-Hall, Englewood Cliffs,
+NJ, 1973. [247] J. Sherman and W. J. Morrison, “Adjustment of an inverse matrix corresponding to a
+change in one element of a given matrix,” Annals of Mathematical Statistics , Vol. 21,
+pp. 124–127, 1950. [248] R. A. Singer, “Estimating optimal tracking ﬁlter performance for manned maneuvering
+targets,” IEEE Transactions on Aerospace and Electronic Systems , Vol. AES-6,
+pp. 473–483, 1970. [249] R. A. Singer and K. W. Behnke, “Real-time tracking ﬁlter evaluation and selection
+for tactical applications,” IEEE Transactions on Aerospace and Electronic Systems ,
+Vol. AES-7, pp.",0,KALMAN FILTERING KALMAN FILTERING,C:\Users\tsrpa\PycharmProject\AI_Research_Assistant\Kalman Filtering and Matlab.pdf,519,"['any means', 'electronic', 'mechanical', 'photocopying', 'recording']",2008,1826,,,Kalman Filtering is a technique used to filter data in flight control systems. This paper is the latest in a series of studies on Kalman Filtering. The paper was published in 2008 by the American Institute of Aeronautics and Space Engineers.,transformers_fallback,RAG with BART,"{'title': 'KALMAN FILTERING KALMAN FILTERING', 'authors': ['any means', 'electronic', 'mechanical', 'photocopying', 'recording'], 'abstract_included': False, 'passage_length': 297}"
+0.611648440361023,"The
+estimator equations for the case where there is correlation between plant and measure-
+ment noise sources and correlated measurement errors were discussed. Relationshipsbetween stationary continuous-time and the Kalman and Wiener ﬁlters were covered. Methods for solving matrix Riccati differential equations have been included. Examples discussed include the applications of the Kalman ﬁlter to (1) estimatingthe state (phase and amplitude) of a harmonic oscillator and (2) a discrete-time
+Kalman ﬁlter implementation of a six-dimensional radar tracking problem. An estimator for the state of a dynamic system at time t, using measurements made
+after time t, is called a smoother . Figure 4.8 Kalman gains.4.12 SUMMARY 177 4.12.2 Important Equations to Remember
+4.12.2.1 Kalman Filter Thediscrete-time model for a linear stochastic system has
+the form
+xk¼Fk/C01xk/C01þGk/C01wk/C01,
+zk¼Hkxkþvk,
+where the zero-mean uncorrelated Gaussian random processes fwkgandfvkghave
+covariances Qkand Rk, respectively, at time tk. The corresponding Kalman ﬁlter
+equations have the form
+^xk(/C0)¼Fk/C01^xk/C01(þ),
+Pk(/C0)¼Fk/C01Pk/C01(þ)FT
+k/C01þGk/C01Qk/C01GT
+k/C01,
+^xk(þ)¼^xk(/C0)þKk(zk/C0Hk^xk(/C0)),
+Kk¼Pk(/C0)HT
+k(HkPk(/C0)HT
+kþR)/C01,
+Pk(þ)¼Pk(/C0)/C0/C22KkHkPk(/C0),
+where (2) indicates the a priori values of the variables (before the information in the
+measurement is used) and ( þ) indicates the a posteriori values of the variables (after
+the information in the measurement is used). The variable Kis the Kalman gain. 4.12.2.2 Kalman–Bucy Filter Thecontinuous-time model for a linear stochastic
+system has the form
+d
+dtx(t)¼F(t)x(t)þG(t)w(t),
+z(t)¼H(t)x(t)þv(t),
+where the zero-mean uncorrelated Gaussian random processes fw(t)gandfv(t)ghave
+covariances Q(t) and R(t), respectively, at time t. The corresponding Kalman–Bucy
+ﬁlter equations for the estimate xˆof the state variable x, given the output signal z,h a v e
+the form
+d
+dt^x(t)¼F(t)^x(t)þK(t)[z(t)/C0H(t)^x(t)],
+K(t)¼P(t)HT(t)R/C01(t),
+d
+dtP(t)¼F(t)P(t)þP(t)FT(t)/C0K(t)R(t)KT(t)þG(t)Q(t)GT(t):LINEAR OPTIMAL FILTERS AND PREDICTORS 178 PROBLEMS
+4.1 A scalar discrete-time random sequence xkis given by
+xkþ1¼0:5xkþwk,
+Ex0¼0,Ex2
+0¼1,Ew2
+k¼1,Ewk¼0,
+where wkis white noise. The observation equation is given by
+zk¼xkþvk
+Evk¼0,Ev2
+k¼1, and vkis also white noise.",0,KALMAN FILTERING KALMAN FILTERING,C:\Users\tsrpa\PycharmProject\AI_Research_Assistant\Kalman Filtering and Matlab.pdf,165,"['any means', 'electronic', 'mechanical', 'photocopying', 'recording']",2008,1826,,,[Summarization failed: index out of range in self],transformers_fallback,RAG with BART,"{'title': 'KALMAN FILTERING KALMAN FILTERING', 'authors': ['any means', 'electronic', 'mechanical', 'photocopying', 'recording'], 'abstract_included': False, 'passage_length': 298}"
+0.601373553276062,"4.1.2.5 Performance Properties of Optimal Estimators The statistical perform-
+ance of the estimator can be predicted a priori (i.e., before it is actually used) by
+solving the nonlinear differential (or difference) equations used in computing theoptimal feedback gains of the estimator. These are called Riccati equations ,
+2and
+the behavior of their solutions can be shown analytically in the most trivial cases. These equations also provide a means for verifying the proper performance of theactual estimator when it is running. 4.2 KALMAN FILTER
+Observational Update Problem for System State Estimator Suppose that a
+measurement has been made at time t
+kand that the information it provides is to be
+1For more mathematically oriented derivations, consult any of the references, such as Anderson and Moore
+[8], Bozic [45], Brammer and Sifﬂing [46], Brown [49], Bryson and Ho [52], Bucy and Joseph [56], Catlin
+[58], Chui and Chen [64], Gelb et al. [95], Jazwinski [116], Kailath [135], Maybeck [183, 184], Mendel
+[192, 193], Nahi [202], Ruymgaart and Soong [234], and Sorenson [256]. 2Named in 1763 by Jean le Rond D’Alembert (1717–1783) for Count Jacopo Francesco Riccati (1676–
+1754), who had studied a second-order scalar differential equation [230], although not the form that wehave here [37, 218]. Kalman gives credit to Richard S. Bucy for showing him that the Riccati differential
+equation is analogous to spectral factorization for deﬁning optimal gains.",0,KALMAN FILTERING KALMAN FILTERING,C:\Users\tsrpa\PycharmProject\AI_Research_Assistant\Kalman Filtering and Matlab.pdf,130,"['any means', 'electronic', 'mechanical', 'photocopying', 'recording']",2008,1826,,,"The statistical perform-ance of the estimator can be predicted a priori (i.e., before it is actually used) by solving the nonlinear differential (or difference) equations used in computing theoptimal feedback gains. These are called Riccati equations and can be shown analytically in the most trivial cases.",transformers_fallback,RAG with BART,"{'title': 'KALMAN FILTERING KALMAN FILTERING', 'authors': ['any means', 'electronic', 'mechanical', 'photocopying', 'recording'], 'abstract_included': False, 'passage_length': 228}"
+0.5935242772102356,"Withthe change to state-space form, the mathematical background needed for the deri-
+vation became much simpler, and the proofs were within the mathematical reach of
+many undergraduates. Earlier Results The Danish astronomer Thorvald Nicolai Thiele (1838–1910) had
+derived what is essentially the Kalman ﬁlter for scalar processes, and some of1.2 ON OPTIMAL ESTIMATION METHODS 15 the seminal ideas in the Kalman ﬁlter had been published by Peter Swerling
+(1929–2001) in 1959 [265] and Ruslan Leont’evich Stratonovich (1930–1997) in
+1960 [133, 261]:
+1.2.6.2 Introduction of the Kalman Filter Kalman’s ideas were met with some
+skepticism among his peers, and he chose a mechanical engineering journal (rather
+than an electrical engineering journal) for publication, because “When you fear
+stepping on hallowed ground with entrenched interests, it is best to go sideways.”8
+His second paper, on the continuous-time case and coauthored with Bucy, was
+once rejected because—as one referee put it—one step in the proof “cannot possiblybe true.” (It was true.) He persisted in presenting his ﬁlter, and there was more
+immediate acceptance elsewhere. It soon became the basis for research topics
+at many universities and the subject of hundreds of doctoral theses in electricalengineering over the next decade or so. 1.2.6.3 Early Applications: The Inﬂuence of Stanley F. Schmidt Kalman
+found a receptive audience for his ﬁlter in the fall of 1960 in a visit to Stanley F.
+Schmidt at the Ames Research Center of NASA in Mountain View, California
+[186]. Schmidt had know Kalman from meetings at technical conferences and hadinvited him to Ames to further explain his approach. Schmidt had recognized its
+potential applicability to a problem then being studied at Ames—the trajectory
+estimation and control problem for the Apollo project, a planned manned missionto the moon and back.",0,KALMAN FILTERING KALMAN FILTERING,C:\Users\tsrpa\PycharmProject\AI_Research_Assistant\Kalman Filtering and Matlab.pdf,26,"['any means', 'electronic', 'mechanical', 'photocopying', 'recording']",2008,1826,,,The Kalman Filter was developed by Danish astronomer Thorvald Nicolai Thiele. Stanley F. Schmidt of NASA recognized its potential applicability to a problem then being studied at Ames. Kalman’s ideas were met with some skepticism among his peers and he chose a mechanical engineering journal for publication.,transformers_fallback,RAG with BART,"{'title': 'KALMAN FILTERING KALMAN FILTERING', 'authors': ['any means', 'electronic', 'mechanical', 'photocopying', 'recording'], 'abstract_included': False, 'passage_length': 289}"

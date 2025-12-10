@@ -1,0 +1,72 @@
+[
+  {
+    "name": "electronic",
+    "paper_count": 1,
+    "keywords": [],
+    "co_authors": [
+      "any means",
+      "recording",
+      "mechanical",
+      "photocopying"
+    ],
+    "h_index_estimate": 1,
+    "research_areas": {},
+    "collaboration_score": 4.0
+  },
+  {
+    "name": "any means",
+    "paper_count": 1,
+    "keywords": [],
+    "co_authors": [
+      "electronic",
+      "recording",
+      "mechanical",
+      "photocopying"
+    ],
+    "h_index_estimate": 1,
+    "research_areas": {},
+    "collaboration_score": 4.0
+  },
+  {
+    "name": "recording",
+    "paper_count": 1,
+    "keywords": [],
+    "co_authors": [
+      "electronic",
+      "any means",
+      "mechanical",
+      "photocopying"
+    ],
+    "h_index_estimate": 1,
+    "research_areas": {},
+    "collaboration_score": 4.0
+  },
+  {
+    "name": "mechanical",
+    "paper_count": 1,
+    "keywords": [],
+    "co_authors": [
+      "electronic",
+      "any means",
+      "recording",
+      "photocopying"
+    ],
+    "h_index_estimate": 1,
+    "research_areas": {},
+    "collaboration_score": 4.0
+  },
+  {
+    "name": "photocopying",
+    "paper_count": 1,
+    "keywords": [],
+    "co_authors": [
+      "electronic",
+      "any means",
+      "recording",
+      "mechanical"
+    ],
+    "h_index_estimate": 1,
+    "research_areas": {},
+    "collaboration_score": 4.0
+  }
+]

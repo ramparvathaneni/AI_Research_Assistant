@@ -1,0 +1,15 @@
+{
+  "query": "Summarize Kalman filtering paper",
+  "synthesis": "[Ollama not available for synthesis - use local mode]",
+  "synthesis_type": "thematic",
+  "paper_count": 5,
+  "papers_used": [
+    "KALMAN FILTERING KALMAN FILTERING",
+    "KALMAN FILTERING KALMAN FILTERING",
+    "KALMAN FILTERING KALMAN FILTERING",
+    "KALMAN FILTERING KALMAN FILTERING",
+    "KALMAN FILTERING KALMAN FILTERING"
+  ],
+  "method": "Multi-Document RAG Synthesis",
+  "timestamp": "2025-12-08T12:43:38.712123"
+}

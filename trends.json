@@ -1,0 +1,138 @@
+[
+  {
+    "cluster_id": 0,
+    "size": 148,
+    "top_terms": [
+      "kalman",
+      "\ufb01lter",
+      "state",
+      "time",
+      "estimation",
+      "smoothing",
+      "\ufb01ltering",
+      "methods",
+      "problem",
+      "model"
+    ],
+    "sample_passage": "KALMAN FILTERING KALMAN FILTERING\nTheory and Practice Using MATLABw\nThird Edition\nMOHINDER S. GREWAL\nCalifornia State University at Fullerton\nANGUS P. ANDREWS\nRockwell Science Center (retired)\n Copyright #2008 by John Wiley & Sons, Inc. All rights reserved\nPublished by John Wiley & Sons, Inc., Hoboken, New Jersey\nPublished simultaneously in Canada\nNo part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form or by\nany means, electronic, mechanical, photocopying, recording, scanning, or otherwise, except as permitted\nunder Section 107 or 108 of the 1976 United States Copyright Act, without either the prior written\npermission of the Publisher, or authorization through payment of the appropriate per-copy fee to theCopyright Clearance Center, Inc., 222 Rosewood Drive, Danvers, MA 01923, (978) 750-8400, fax\n(978) 750-4470, or on the web at www.copyright.com. Requests to the Publisher for permission should\nbe addressed to the Permissions Department, John Wiley & Sons, Inc., 111 River Street, Hoboken, NJ\n07030, (201) 748-6011, fax (201) 748-6008, or online at http: //www.wiley.com /go/permission. Limit of Liability /Disclaimer of Warranty: While the publisher and author have used their best efforts in\npreparing this book, they make no representations or warranties with respect to the accuracy or complete-ness of the contents of this book and speci\ufb01cally disclaim any implied warranties of merchantability or\n\ufb01tness for a particular purpose. No warranty may be created or extended by sales representatives or\nwritten sales materials. The advice and strategies contained herein may not be suitable for your situation. You should consult with a professional where appropriate. Neither the publisher nor author shall be liable\nfor any loss of pro\ufb01t or any other commercial damages, including but not limited to special, incidental,consequential, or other damages."
+  },
+  {
+    "cluster_id": 1,
+    "size": 25,
+    "top_terms": [
+      "vol",
+      "pp",
+      "york",
+      "new york",
+      "new",
+      "control",
+      "ieee",
+      "transactions",
+      "ieee transactions",
+      "control vol"
+    ],
+    "sample_passage": "ThisAPPENDIX B: A MATRIX REFRESHER 546 fact can be used to derive the formula for the derivative of a matrix inverse:\n0\u00bcd\ndtI\n\u00bcd\ndt[F(t)F/C01(t)]\n\u00bcd\ndtF(t)/C20/C21\nF/C01(t)\u00feF(t)d\ndtF/C01(t)/C20/C21\n,\nd\ndtF/C01(t)\u00bc/C0F/C01d\ndtF(t)/C20/C21\nF/C01(B:10)\nB.9.2 Gradients of Quadratic Forms\nIff(x) is a differentiable scalar-valued function of an n-vector x, then the vector\n@f\n@x\u00bc@f\n@x1,@f\n@x2,@f\n@x3,...,@f\n@xn/C20/C21T\nis called the gradient offwith respect to x. In the case where fis a quadratic form with\nsymmetric matrix A, the ith component of its gradient will be\n@\n@x(xTAx)/C20/C21\ni\u00bc@\n@xiX\njajjx2\nj\u00fe2X\nj,kajkxjxk ! \u00bc2aiixi\u00fe2X\ni,kaikxk\u00fe2X\nj,iajixj ! \u00bc2aiixi\u00fe2X\ni=kaikxk ! \u00bc2Xn\nk\u00bc1aikxk\n\u00bc(2Ax)i:\nThat is, the gradient vector can be expressed as\n@\n@x(xTAx)\u00bc2Ax:B.9 DERIVATIVES OF MATRICES 547 BIBLIOGRAPHY\n[1] F. S. Acton, Numerical Methods That Usually Work , Mathematical Association of\nAmerica, Washington DC, 1991 (revision of the 1970 edition published by Harper &Rowe, New York). [2] W. S. Agee and R. H. Turner, Triangular Decomposition of a Positive De\ufb01nite Matrix\nPlus a Symmetric Dyad, with Applications to Kalman Filtering , White Sands Missile\nRange Technical Report No. 38, Oct. 1972. [3] D. W. Allan, \u201cStatistics of atomic frequency standards,\u201d IEEE Proceedings , Vol. 54,\npp. 221\u2013230, 1966. [4] E. Allen, Modeling with Ito \u00b4Stochastic Differential Equations , Springer, Berlin, 2007. [5] B. D. O. Anderson, \u201cProperties of optimal linear smoothing,\u201d IEEE Transactions on\nAutomatic Control , Vol. AC-14, pp. 114\u2013115, 1969. [6] B. D. O. Anderson, \u201cSecond-order convergent algorithms for the steady-state Riccati\nequation,\u201d International Journal of Control , Vol. 28, pp. 295\u2013306, 1978. [7] B. D. O. Anderson and S. Chirarattananon, \u201cSmoothing as an improvment on \ufb01ltering:\nA universal bound,\u201d Electronics Letters , Vol. 7, No. 18, pp. 524\u2013525, 1971. [8] B. D. O. Anderson and J."
+  },
+  {
+    "cluster_id": 2,
+    "size": 88,
+    "top_terms": [
+      "ins",
+      "navigation",
+      "gnss",
+      "errors",
+      "vehicle",
+      "satellite",
+      "receiver",
+      "error",
+      "position",
+      "sensor"
+    ],
+    "sample_passage": "The associated error model for an accelerometer\nin terms of unknown parameters of the sensor is as follows:\nDbm\u00bcbm/C10z\u00febA\u00fehAbm\u00feb2\nm(FI1/C0FX1)\u00fedb,\nwhere\nDbm\u00bcthe midpoint acceleration error\n/C10\u00bcthe cross product (for 3 /C21 vectors)\nz\u00bca3/C21 vector representing attitude alignment errors between \u201cplatform\u201d\naxes and computational axes\nbA\u00bca3/C21 vector of unknown accelerometer biases, normalized to the\nmagnitude of gravity\nhA\u00bcS1d12d13\n0 S2d23\n00 S32\n435\nand\nS\ni\u00bcunknown accelerometer scale factor errors ( i\u00bc1, 2, 3)\ndij\u00bcunknown accelerometer axes nonorthogonalities3.6 SHAPING FILTERS AND STATE AUGMENTATION 97 db\u00bcother error terms, some of which are observable; for practicality in our\nexample, they are not estimated, only compensated for with factory-cali-\nbrated values\nFI1\u00bca3/C21 unknown acceleration-squared nonlinearity for acceleration\nalong the accelerometer input axis\nFX1\u00bca3/C21 unknown acceleration-squared nonlinearity for acceleration\nnormal to the accelerometer input axis\nbm\u00bca3/C21 vector [ b1,b2,b3]Tof midpoint components of acceleration in\nplatform coordinates\nb2\nm\u00bcb2\nm00\n0b2\n20\n00 b2\n32\n435\nThe 12 /C21 accelerometer state vector x\nAis composed of the subvectors and\nscalars\nxA\u00bc bT\nA|{z}\n1/C23S1d12S2d13d23S3(FX1/C0FI1)T\n|\ufb04\ufb04\ufb04\ufb04\ufb04\ufb04\ufb04\ufb04\ufb04 \ufb04{z\ufb04\ufb04\ufb04\ufb04\ufb04\ufb04\ufb04\ufb04\ufb04 \ufb04}\n1/C232\n643\n75T\n:\nThe 12 unknown parameters will be modeled as random walks (see Table 3.1) for the\nparameter identi\ufb01cation problem to be discussed in Chapter 7 (Example 7.6)."
+  },
+  {
+    "cluster_id": 3,
+    "size": 23,
+    "top_terms": [
+      "c1",
+      "c1 c1",
+      "matrix",
+      "bmfls",
+      "00",
+      "c1 00",
+      "c01",
+      "00 c1",
+      "p1",
+      "c12"
+    ],
+    "sample_passage": "2.3.2 Dynamic Coef\ufb01cient Matrices and Input Coupling Matrices\nThe dynamics of linear systems are represented by a set of n\ufb01rst-order linear differ-\nential equations expressible in vector form as\n_x(t)\u00bcd\ndtx(t)\n\u00bcF(t)x(t)\u00feC(t)u(t); (2:5)\nwhere the elements and components of the matrices and vectors can be functions\nof time:\nF(t)\u00bcf11(t)f12(t)f13(t)/C1/C1/C1 f1n(t)\nf21(t)f22(t)f23(t)/C1/C1/C1 f2n(t)\nf31(t)f32(t)f33(t)/C1/C1/C1 f3n(t)\n...............\nfn1(t)fn2(t)fn3(t)/C1/C1/C1 fnn(t)2\n66666643\n7777775,\nC(t)\u00bcc\n11(t)c12(t)c13(t)/C1/C1/C1 c1r(t)\nc21(t)c22(t)c23(t)/C1/C1/C1 c2r(t)\nc31(t)c32(t)c33(t)/C1/C1/C1 c3r(t)\n...............\ncn1(t)cn2(t)cn3(t)/C1/C1/C1 cnr(t)2\n66666643\n7777775,\nu(t)\u00bcu\n1(t)u2(t)u3(t)/C1/C1/C1 ur(t)/C2/C3T:\nThe matrix F(t) is called the dynamic coef\ufb01cient matrix or simply the dynamic matrix . Its elements are called the dynamic coef\ufb01cients . The matrix C(t) is called the\ninput coupling matrix , and its elements are called input coupling coef\ufb01cients . The\nr-vector uis called the input vector .2.3 CONTINUOUS LINEAR SYSTEMS AND THEIR SOLUTIONS 41 Nonhomogeneous Part The term C(t)u(t) in Equation 2.5 is called the nonhomo-\ngeneous part of the differential equation, because it does not depend upon the depen-\ndent variable x. Example 2.4 (Dynamic Equation for a Heating /Cooling System) Consider the\ntemperature Tin a heated, enclosed room or building as the state variable of a\ndynamic system. A simpli\ufb01ed plant model for this dynamic system is the linear\nequation\n_T(t)\u00bc/C0kc\u00bdT(t)/C0To(t)/C138\u00fekhu(t),\nwhere the constant \u201ccooling coef\ufb01cient\u201d kcdepends on the quality of thermal insula-\ntion from the outside, Tois the temperature outside, khis the heating /cooling rate\ncoef\ufb01cient of the heater or cooler, and uis an input function that is either u\u00bc0\n(off) or u\u00bc1 (on) and can be de\ufb01ned as a function of any measurable quantities. The outside temperature To, on the other hand, is an example of an input function\nwhich may be directly measurable at any time but is not predictable in the future. It is effectively a random process."
+  },
+  {
+    "cluster_id": 4,
+    "size": 29,
+    "top_terms": [
+      "c0",
+      "c01",
+      "tk",
+      "xk",
+      "time",
+      "xk c0",
+      "pk",
+      "t0",
+      "\u00bcf",
+      "equation"
+    ],
+    "sample_passage": "For many practical problems,\nhowever, one is only interested in knowing the state of a system at a discrete set of\ntimes t[ft1,t2,t3,...g. These discrete times may, for example, correspond to the\ntimes at which the outputs of a system are sampled (such as the times at which\nPiazzi recorded the direction to Ceres). For problems of this type, it is convenient\nto order the times tkaccording to their integer subscripts:\nt0,t1,t2,/C1/C1/C1tk/C01,tk,tk\u00fe1,/C1/C1/C1:\nThat is, the time sequence is ordered according to the subscripts, and the subscripts\ntake on all successive values in some range of integers. For problems of this type, it\nsuf\ufb01ces to de\ufb01ne the state of the dynamic system as a recursive relation,\nx(tk\u00fe1)\u00bcf(x(tk);tk;tk\u00fe1); (2:4)\nby means of which the state is represented as a function of its previous state. This is a\nde\ufb01nition of a discrete dynamic system . For systems with uniform time intervals Dt\ntk\u00bckDt:2.2 DYNAMIC SYSTEM MODELS 39 2.2.3.1 Shorthand Notation for Discrete-Time Systems It uses up a lot of ink if\none writes x(tk) when all one cares about is the sequence of values of the state variable\nx. It is more ef\ufb01cient to shorten this to xk, so long as it is understood that it stands for\nx(tk), and not the kth component of x. If one must talk about a particular component at\na particular time, one can always resort to writing xi(tk) to remove any ambiguity. Otherwise, let us drop tas a symbol whenever it is clear from the context that we\nare talking about discrete-time systems. 2.2.4 Time-Varying Systems and Time-Invariant Systems\nThe term physical plant orplant is sometimes used in place of dynamic system ,\nespecially for applications in manufacturing."
+  },
+  {
+    "cluster_id": 5,
+    "size": 86,
+    "top_terms": [
+      "matrix",
+      "cholesky",
+      "triangular",
+      "\u00f06",
+      "matrices",
+      "square",
+      "sigma",
+      "end",
+      "symmetric",
+      "factors"
+    ],
+    "sample_passage": "1.2.7.3 James E. Potter (1937\u20132005) and Square-Root Filtering The biggest\nbreakthrough in improving the numerical stability of Kalman \ufb01ltering occurred at\nthe Instrumentation Laboratory at MIT, the prime contractor for guidance and\ncontrol of the Apollo moon project. The Kalman \ufb01lter for Apollo navigation could\nbe implemented in 36-bit \ufb02oating-pointing arithmetic on an IBM 700-series main-\nframe computer, but it would eventually have to run on a \ufb02ight computer using\n15-bit \ufb01xed-point arithmetic. The main problem was implementing the Riccati\nequation solution. James Potter was then an MIT graduate student working part-time at the laboratory. He took the problem home with him on a Friday and came\nback on the following Monday with the solution. Potter introduced the idea of factoring the covariance matrix into Cholesky\nfactors ,\n11in the format\nP\u00bcCCT,( 1 :14)\nand expressing the observational update equations in terms of the Cholesky factor C,\nrather than P. The result was better numerical stability of the \ufb01lter implementation\nat the expense of added computational complexity. A generalization of the Potter\nmethod to handle vector-valued measurements was published by one of the\nauthors [10] in 1968, but a more ef\ufb01cient implementation\u2014in terms of triangular\nCholesky factors\u2014was published by Bennet in 1967 [29]. 1.2.7.4 Improved Square-Root and UD Filters There was a rather rapid devel-\nopment of faster algorithmic methods for square-root \ufb01ltering in the 1970s, following\nthe work at NASA /JPL (then called the Jet Propulsion Laboratory, at the California\nInstitute of Technology) in the late 1960s by Dyer and McReynolds [78] on temporal\nupdate methods for Cholesky factors. Extensions of square-root covariance and\ninformation \ufb01lters were introduced in Kaminski\u2019s 1971 thesis [147] at Stanford\nUniversity."
+  },
+  {
+    "cluster_id": 6,
+    "size": 66,
+    "top_terms": [
+      "c20",
+      "c20 c21",
+      "c21",
+      "c01",
+      "matrix",
+      "equation",
+      "time",
+      "differential",
+      "equations",
+      "solution"
+    ],
+    "sample_passage": "There are n\nsuch equations of the form\n0\u00bc@12\n@^xk(1:6)\n\u00bc2Xm\ni\u00bc1hikXn\nj\u00bc1hij^xj/C0zi\"#\n(1:7)\nfork\u00bc1, 2, 3, ...,n. Note that in this last equation the expression\nXn\nj\u00bc1hij^xj/C0zi\u00bcfH^x/C0zgi; (1:8)\ntheith row of Hx\u02c62z, and the outermost summation is equivalent to the dot product\nof the kth column of Hwith Hx\u02c62z. Therefore, Equation 1.7 can be written as\n0\u00bc2HT\u00bdH^x/C0z/C138 (1:9)\n\u00bc2HTH^x/C02HTz (1:10)\nor\nHTH^x\u00bcHTz,GENERAL INFORMATION 8 where the matrix transpose HTis de\ufb01ned as\nHT\u00bch11h21h31 ... hm1\nh12h22h32 ... hm2\nh13h23h33 ... hm3\n...............\nh1nh2nh3n ... hmn2\n6666643\n777775(1:11)\nthe normal equation of the linear least squares problem. The equation\nH\nTH^x\u00bcHTz (1:12)\nis called the normal equation or the normal form of the equation for the linear\nleast-squares problem . It has precisely as many equivalent scalar equations as\nunknowns. The Gramian of the Linear Least Squares Problem The normal equation has the\nsolution\n^x\u00bc(HTH)/C01HTz;\nprovided that the matrix\nG\u00bc HTH (1:13)\nisnonsingular (i.e., invertible). The matrix product G\u00bcHTHin this equation\nis called the Gramian matrix .3The determinant of the Gramian matrix characterizes\nwhether or not the column vectors of Hare linearly independent. If its determinant\nis zero, the column vectors of Hare linearly dependent and x\u02c6cannot be\ndetermind uniquely. If its determinant is nonzero, then the solution x\u02c6is uniquely\ndetermined. Least-Squares Solution In the case where the Gramian matrix isinvertible (i.e.,\nnonsingular), the solution x\u02c6is called the least-squares solution of the overdetermined\nlinear inversion problem . It is an estimate that makes no assumptions about the\n3Named for the Danish mathematician J\u00f8rgen Pedersen Gram (1850\u20131916). This matrix is also related to\nwhat is called the unscaled Fisher information matrix , named after the English statistician Ronald Aylmer\nFisher (1890\u20131962)."
+  },
+  {
+    "cluster_id": 7,
+    "size": 63,
+    "top_terms": [
+      "probability",
+      "function",
+      "random",
+      "noise",
+      "time",
+      "mean",
+      "gaussian",
+      "state",
+      "processes",
+      "process"
+    ],
+    "sample_passage": "He gave the \ufb01rst rigorous proof of the law of large numbers\nfor repeated independent trials (now called Bernoulli trials ). Thomas Bayes\n(1702\u20131761) derived his famous rule for statistical inference sometime after\nBernoulli. Abraham de Moivre (1667\u20131754), Pierre Simon Marquis de Laplace\n(1749\u20131827), Adrien Marie Legendre (1752\u20131833), and Carl Friedrich Gauss\n(1777\u20131855) continued this development into the nineteenth century. Between the early nineteenth century and the mid-twentieth century, the probabil-\nities themselves began to take on more meaning as physically signi\ufb01cant attributes.The idea that the laws of nature embrace random phenomena and that these aretreatable by probabilistic models began to emerge in the nineteenth century. The\ndevelopment and application of probabilistic models for the physical world expanded\nrapidly in that period. It even became an important part of sociology. The work ofJames Clerk Maxwell (1831\u20131879) in statistical mechanics established the probabil-\nistic treatment of natural phenomena as a scienti\ufb01c (and successful) discipline. Andrei\nAndreyevich Markov (1856\u20131922) would develop much of the theory of what istoday called a Markov process (in continuous time) or Markov chain (in discrete\ntime), a random process with the property that the evolution over time of itsprobability distribution can be treated as an initial-value problem. That is, theinstantaneous variation with time of the probability distribution of possible states\nof the process is determined by the current distribution, which includes the effects\nof all past history of the process. An important \ufb01gure in probability theory and the theory of random processes\nin the twentieth century was the Russian academician Andrei NikolaeovichKolmogorov (1903\u20131987). Starting around 1925, working with AleksandrYakovlevich Khinchin and others, he reestablished the foundations of probability\ntheory on measure theory , which had originated as the basis for integration theory\nand became the accepted mathematical basis of probability and random processes."
+  }
+]

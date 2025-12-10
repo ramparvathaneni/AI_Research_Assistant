@@ -1,0 +1,200 @@
+{
+  "timestamp": "2025-12-08T12:43:40.754550",
+  "summary": {
+    "total_papers": 1,
+    "total_passages": 528,
+    "analysis_timestamp": "2025-12-08T12:43:40.754550"
+  },
+  "agents": {
+    "citation_analysis": {
+      "influential_papers": [
+        {
+          "paper_id": "ref_0",
+          "title": "Unknown",
+          "citations_score": 0.07833333333333334,
+          "citation_count": 47
+        },
+        {
+          "paper_id": "ref_1",
+          "title": "Unknown",
+          "citations_score": 0.013333333333333334,
+          "citation_count": 8
+        },
+        {
+          "paper_id": "ref_2",
+          "title": "Unknown",
+          "citations_score": 0.013333333333333334,
+          "citation_count": 8
+        },
+        {
+          "paper_id": "ref_3",
+          "title": "Unknown",
+          "citations_score": 0.013333333333333334,
+          "citation_count": 8
+        },
+        {
+          "paper_id": "ref_4",
+          "title": "Unknown",
+          "citations_score": 0.011666666666666667,
+          "citation_count": 7
+        }
+      ],
+      "network_stats": {
+        "nodes": 1,
+        "edges": 600,
+        "density": 0
+      }
+    },
+    "gap_detection": {
+      "total_gaps": 241,
+      "gap_clusters": 5,
+      "top_clusters": [
+        "QA402.3.G695 2008\n629.8\u2019312\u2014dc22\n200803733\nPrinted in the United States of America\n1 0987654321 CONTENTS\nPreface ix\nAcknowledgments xiii\nList of Abbreviations xv\n1 General Information 1\n1.1 On Kalman Filtering, 1\n1.2 On Optimal Estimation Methods, 51.3 On the Notation Used In This Book, 23\n1.4 Summary, 25\nProblems, 26\n2 Linear Dynamic Systems 31\n2.1 Chapter Focus, 312.2 Dynamic System Models, 36\n2.3 Continuous Linear Systems and Their Solutions, 40\n2.4 Discrete Linear Systems and Their Solutions, 532.5 Observability of Linear Dynamic System Models, 55\n2.6 Summary, 61\nProblems, 64\n3 Random Processes and Stochastic Systems 67\n3.1 Chapter Focus, 673.2 Probability and Random Variables (RVs), 70\n3.3 Statistical Properties of RVs, 78\nv 3.4 Statistical Properties of Random Processes (RPs), 80\n3.5 Linear RP Models, 88\n3.6 Shaping Filters and State Augmentation, 953.7 Mean and Covariance Propagation, 99\n3.8 Relationships Between Model Parameters, 105\n3.9 Orthogonality Principle, 1143.10 Summary, 118\nProblems, 121\n4 Linear Optimal Filters and Predictors 131\n4.1 Chapter Focus, 131\n4.2 Kalman Filter, 1334.3 Kalman\u2013Bucy Filter, 144\n4.4 Optimal Linear Predictors, 146\n4.5 Correlated Noise Sources, 1474.6 Relationships Between Kalman\u2013Bucy and Wiener Filters, 148\n4.7 Quadratic Loss Functions, 149\n4.8 Matrix Riccati Differential Equation, 1514.9 Matrix Riccati Equation In Discrete Time, 165\n4.10 Model Equations for Transformed State Variables, 170\n4.11 Application of Kalman Filters, 1724.12 Summary, 177\nProblems, 179\n5 Optimal Smoothers 183\n5.1 Chapter Focus, 183\n5.2 Fixed-Interval Smoothing, 1895.3 Fixed-Lag Smoothing, 200\n5.4 Fixed-Point Smoothing, 213\n5.5 Summary, 220Problems, 221\n6 Implementation Methods 225\n6.1 Chapter Focus, 225\n6.2 Computer Roundoff, 227\n6.3 Effects of Roundoff Errors on Kalman Filters, 2326.4 Factorization Methods for Square-Root Filtering, 238\n6.5 Square-Root and UDFilters, 261\n6.6 Other Implementation Methods, 2756.7 Summary, 288\nProblems, 289\n7 Nonlinear Filtering 293\n7.1 Chapter Focus, 293\n7.2 Quasilinear Filtering, 296CONTENTS vi 7.3 Sampling Methods for Nonlinear Filtering, 330\n7.4 Summary, 345\nProblems, 350\n8 Practical Considerations 355\n8.1 Chapter Focus, 3558.2 Detecting and Correcting Anomalous Behavior, 356\n8.3 Pre\ufb01ltering and Data Rejection Methods, 379\n8.4 Stability of Kalman Filters, 3828.5 Suboptimal and Reduced-Order Filters, 383\n8.6 Schmidt\u2013Kalman Filtering, 393\n8.7 Memory, Throughput, and Wordlength Requirements, 4038.8 Ways to Reduce Computational Requirements, 409\n8.9 Error Budgets and Sensitivity Analysis, 414\n8.10 Optimizing Measurement Selection Policies, 4198.11 Innovations Analysis, 424\n8.12 Summary, 425\nProblems, 426\n9 Applications to Navigation 427\n9.1 Chapter Focus, 4279.2 Host Vehicle Dynamics, 431\n9.3 Inertial Navigation Systems (INS), 435\n9.4 Global Navigation Satellite Systems (GNSS), 4659.5 Kalman Filters for GNSS, 470\n9.6 Loosely Coupled GNSS /INS Integration, 488\n9.7 Tightly Coupled GNSS /INS Integration, 491\n9.8 Summary, 507\nProblems, 508\nAppendix A MATLAB Software 511\nA.1 Notice, 511\nA.2 General System Requirements, 511\nA.3 CD Directory Structure, 512\nA.4 MATLAB Software for Chapter 2, 512A.5 MATLAB Software for Chapter 3, 512\nA.6 MATLAB Software for Chapter 4, 512\nA.7 MATLAB Software for Chapter 5, 513A.8 MATLAB Software for Chapter 6, 513\nA.9 MATLAB Software for Chapter 7, 514\nA.10 MATLAB Software for Chapter 8, 515A.11 MATLAB Software for Chapter 9, 515\nA.12 Other Sources of Software, 516CONTENTS vii Appendix B A Matrix Refresher 519\nB.1 Matrix Forms, 519\nB.2 Matrix Operations, 523B.3 Block Matrix Formulas, 527\nB.4 Functions of Square Matrices, 531\nB.5 Norms, 538B.6 Cholesky Decomposition, 541\nB.7 Orthogonal Decompositions of Matrices, 543\nB.8 Quadratic Forms, 545B.9 Derivatives of Matrices, 546\nBibliography 549\nIndex 565CONTENTS viii PREFACE\nThis book is designed to provide familiarity with both the theoretical andpractical\naspects of Kalman \ufb01ltering by including real-world problems in practice as illustrative\nexamples.",
+        "The material includes the essential technical background for Kalman \ufb01lter-\ning and the more practical aspects of implementation: how to represent the problem ina mathematical model, analyze the performance of the estimator as a function of\nsystem design parameters, implement the mechanization equations in numerically\nstable algorithms, assess its computational requirements, test the validity of results,and monitor the \ufb01lter performance in operation. These are important attributes of\nthe subject that are often overlooked in theoretical treatments but are necessary for\napplication of the theory to real-world problems. In this third edition, we have included important developments in the implemen-\ntation and application of Kalman \ufb01ltering over the past several years, including adap-\ntations for nonlinear \ufb01ltering, more robust smoothing methods, and developingapplications in navigation. We have also incorporated many helpful corrections and suggestions from our\nreaders, reviewers, colleagues, and students over the past several years for theoverall improvement of the textbook. All software has been provided in MATLAB\n1so that users can take advantage of\nits excellent graphing capabilities and a programming interface that is very close tothe mathematical equations used for de\ufb01ning Kalman \ufb01ltering and its applications. See Appendix A for more information on MATLAB software. The inclusion of the software is practically a matter of necessity, because Kalman\n\ufb01ltering would not be very useful without computers to implement it. It provides a\n1MATLAB is a registered trademark of The Mathworks, Inc.\nix better learning experience for the student to discover how the Kalman \ufb01lter works by\nobserving it in action. The implementation of Kalman \ufb01ltering on computers also illuminates some of the\npractical considerations of \ufb01nite-wordlength arithmetic and the need for alternative\nalgorithms to preserve the accuracy of the results.",
+        "If the student wishes to apply\nwhat she or he learns, then it is essential that she or he experience its workingsand failings\u2014and learn to recognize the difference. The book is organized as a text for an introductory course in stochastic processes at\nthe senior level and as a \ufb01rst-year graduate-level course in Kalman \ufb01ltering theory andapplication. It can also be used for self-instruction or for purposes of review by practi-\ncing engineers and scientists who are not intimately familiar with the subject. The\norganization of the material is illustrated by the following chapter-level dependencygraph, which shows how the subject of each chapter depends upon material in other\nchapters. The arrows in the \ufb01gure indicate the recommended order of study. Boxes\nabove another box and connected by arrows indicate that the material represented bythe upper boxes is background material for the subject in the lower box. Chapter 1 provides an informal introduction to the general subject matter by way\nof its history of development and application. Chapters 2 and 3 and Appendix B cover\nthe essential background material on linear systems, probability, stochastic processes,\nand modeling. These chapters could be covered in a senior-level course in electrical,computer, and systems engineering. Chapter 4 covers linear optimal \ufb01lters and predictors, with detailed examples of\napplications. Chapter 5 is a new tutorial-level treatment of optimal smoothing\nPREFACE x methods based on Kalman \ufb01ltering models, including more recent, more robust\nimplementations. Chapter 7 is devoted to nonlinear applications, including extended\nKalman \ufb01lters for quasilinear problems, and to sampling-based methods for extend-ing Kalman \ufb01ltering to more highly nonlinear problems. Applications of these tech-\nniques to the identi\ufb01cation of unknown parameters of systems are given as examples. Chapter 6 covers the more modern implementation techniques, with algorithmsprovided for computer implementation.",
+        "Chapter 8 deals with more practical matters of implementation and use beyond the\nnumerical methods of Chapter 7. These matters include memory and throughputrequirements (and methods to reduce them), divergence problems (and effective reme-\ndies), and practical approaches to suboptimal \ufb01ltering and measurement selection. As a demonstration of how to develop and evaluate applications of Kalman \ufb01ltering,\nin Chapter 9 we show how to develop different Kalman \ufb01ltering con\ufb01gurations for inte-\ngrating global navigation satellite system receivers with inertial navigation systems. Chapters 4\u20138 cover the essential material for a \ufb01rst-year graduate class in Kalman\n\ufb01ltering theory and application or as a basic course in digital estimation theory and\napplication. M\nOHINDER S. G REWAL ,PHD,P E\nANGUS P. A NDREWS ,PHDPREFACE xi ACKNOWLEDGMENTS\nThe authors express their appreciation to the following individuals for their contri-\nbutions during the preparation of the core material: Robert W. Bass, E. Richard\nCohen, Thomas W. De Vries, Reverend Joseph Gaffney, Thomas L. Gunckel II,Dwayne Heckman, Robert A. Hubbs, Thomas Kailath, Rudolf E. Kalman, Alan J.\nLaub, Robert F. Nease, John C. Pinson, John M. Richardson, Jorma Rissanen,\nGerald E. Runyon, Joseph Smith, and Donald F. Wiberg. We also express ourappreciation to Donald Knuth and Leslie Lamport for T EX and L\nATEX, respectively. In addition, the following individuals deserve special recognition for their careful\nreview, corrections, and suggestions for improving the second edition: Dean Dangand Gordon Inverarity. For the third edition, we wish to thank Kenneth W. Fertig, former Chief\nStatistician of Rockwell International, for providing us with better statisticalexamples. We also thank Mark Arlinghaus and Seung Hyun Kong for needed correc-\ntions to the second edition. Most of all, for their dedication, support, and understanding throughout the writing\nof all editions, we dedicate this book to Sonja Grewal and Jeri Andrews.",
+        "Theoretically , the Kalman \ufb01lter is an estimator for what is called the linear-quadratic\nproblem , which is the problem of estimating the instantaneous \u201cstate\u201d (a concept that\nwill be made more precise in the next chapter) of a linear dynamic system perturbed\nby white noise\u2014by using measurements linearly related to the state but corrupted\nby white noise. The resulting estimator is statistically optimal with respect to any\nquadratic function of estimation error. Practically , the Kalman \ufb01lter is one of the greater discoveries in the history of stat-\nistical estimation theory and possibly the greatest discovery in the twentieth century. It has enabled humankind to do many things that could not have been done without it,\nand it has become as indispensable as silicon in the makeup of many electronicsystems. Its most immediate applications have been for the control of complex\ndynamic systems such as continuous manufacturing processes, aircraft, ships, or\nspacecraft. To control a dynamic system, you must \ufb01rst know what it is doing. Forthese applications, it is not always possible or desirable to measure every variable\nKalman Filtering: Theory and Practice using MATLABw, Third Edition . By Mohinder S. Grewal\nand Angus P. Andrews\nCopyright #2008 John Wiley & Sons, Inc.\n1 that you want to control, and the Kalman \ufb01lter provides a means for inferring the\nmissing information from indirect and noisy measurements. The Kalman \ufb01lter is\nalso used for predicting the likely future courses of dynamic systems that peopleare not likely to control, such as the \ufb02ow of rivers during \ufb02oods, the trajectories of\ncelestial bodies, or the prices of traded commodities. From a practical standpoint, these are the perspectives that this book will present:\n\u2020It is only a tool ."
+      ]
+    },
+    "author_profiling": {
+      "total_authors": 5,
+      "top_experts": [
+        {
+          "name": "electronic",
+          "paper_count": 1,
+          "keywords": [],
+          "co_authors": [
+            "any means",
+            "recording",
+            "mechanical",
+            "photocopying"
+          ],
+          "h_index_estimate": 1,
+          "research_areas": {},
+          "collaboration_score": 4.0
+        },
+        {
+          "name": "any means",
+          "paper_count": 1,
+          "keywords": [],
+          "co_authors": [
+            "electronic",
+            "recording",
+            "mechanical",
+            "photocopying"
+          ],
+          "h_index_estimate": 1,
+          "research_areas": {},
+          "collaboration_score": 4.0
+        },
+        {
+          "name": "recording",
+          "paper_count": 1,
+          "keywords": [],
+          "co_authors": [
+            "electronic",
+            "any means",
+            "mechanical",
+            "photocopying"
+          ],
+          "h_index_estimate": 1,
+          "research_areas": {},
+          "collaboration_score": 4.0
+        },
+        {
+          "name": "mechanical",
+          "paper_count": 1,
+          "keywords": [],
+          "co_authors": [
+            "electronic",
+            "any means",
+            "recording",
+            "photocopying"
+          ],
+          "h_index_estimate": 1,
+          "research_areas": {},
+          "collaboration_score": 4.0
+        },
+        {
+          "name": "photocopying",
+          "paper_count": 1,
+          "keywords": [],
+          "co_authors": [
+            "electronic",
+            "any means",
+            "recording",
+            "mechanical"
+          ],
+          "h_index_estimate": 1,
+          "research_areas": {},
+          "collaboration_score": 4.0
+        }
+      ]
+    },
+    "temporal_analysis": {
+      "time_periods": 1,
+      "emerging_topics": []
+    },
+    "insights": {
+      "total_insights": 4,
+      "insights_summary": [
+        {
+          "insight_id": "consensus_0",
+          "title": "Consensus: learning",
+          "type": "consensus",
+          "evidence_papers": [
+            "Kalman Filtering and Matlab"
+          ],
+          "description": "Multiple papers discuss learning, indicating research consensus.",
+          "related_concepts": [
+            "learning"
+          ],
+          "confidence": 0.003787878787878788,
+          "implications": null
+        },
+        {
+          "insight_id": "consensus_1",
+          "title": "Consensus: model",
+          "type": "consensus",
+          "evidence_papers": [
+            "Kalman Filtering and Matlab"
+          ],
+          "description": "Multiple papers discuss model, indicating research consensus.",
+          "related_concepts": [
+            "model"
+          ],
+          "confidence": 0.5018939393939394,
+          "implications": null
+        },
+        {
+          "insight_id": "consensus_2",
+          "title": "Consensus: network",
+          "type": "consensus",
+          "evidence_papers": [
+            "Kalman Filtering and Matlab"
+          ],
+          "description": "Multiple papers discuss network, indicating research consensus.",
+          "related_concepts": [
+            "network"
+          ],
+          "confidence": 0.005681818181818182,
+          "implications": null
+        },
+        {
+          "insight_id": "consensus_3",
+          "title": "Consensus: algorithm",
+          "type": "consensus",
+          "evidence_papers": [
+            "Kalman Filtering and Matlab"
+          ],
+          "description": "Multiple papers discuss algorithm, indicating research consensus.",
+          "related_concepts": [
+            "algorithm"
+          ],
+          "confidence": 0.16098484848484848,
+          "implications": null
+        }
+      ]
+    }
+  }
+}
